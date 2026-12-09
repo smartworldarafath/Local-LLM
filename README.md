@@ -33,7 +33,7 @@
 
 <p align="center">
   <a href="https://github.com/smartworldarafath/Local-LLM/releases"><img src="https://img.shields.io/github/downloads/smartworldarafath/Local-LLM/total?style=for-the-badge&logo=github&color=0ea5e9&label=Downloads" alt="Total Downloads" /></a>
-  <a href="https://hits.sh/github.com/smartworldarafath/Local-LLM/"><img src="https://hits.sh/github.com/smartworldarafath/Local-LLM.svg?style=for-the-badge&label=Visits&color=8b5cf6" alt="Total Visits" /></a>
+  <a href="https://github.com/smartworldarafath/Local-LLM/graphs/traffic"><img src="https://raw.githubusercontent.com/smartworldarafath/smartworldarafath/main/assets/visits/Local-LLM.svg" alt="Total Visits" /></a>
   <a href="https://github.com/smartworldarafath/Local-LLM/watchers"><img src="https://img.shields.io/github/watchers/smartworldarafath/Local-LLM?style=for-the-badge&logo=github&color=10b981&label=Watching" alt="Watching" /></a>
 </p>
 
